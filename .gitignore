@@ -1,2 +1,4 @@
 .DS_Store
 viral-video/voice_cache/
+__pycache__/
+plant-video/music.wav

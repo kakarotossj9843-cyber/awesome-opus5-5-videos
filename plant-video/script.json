@@ -1,0 +1,10 @@
+[
+ {"start": 0,   "end": 5,   "text": "¿Tu planta tiene hojas amarillas? Antes de regarla otra vez, revisa esto."},
+ {"start": 5,   "end": 20,  "text": "Primero, mira la planta completa, no solo una hoja. El amarilleo puede tener varias causas: el riego, el drenaje, la luz, o incluso el envejecimiento normal de las hojas más viejas. Por eso conviene revisar antes de cambiar algo."},
+ {"start": 20,  "end": 45,  "text": "Empieza por la tierra. Mete un dedo unos dos o tres centímetros. Si todavía la sientes húmeda, espera antes de volver a regar. Regar sobre tierra que sigue mojada es un descuido muy común. Si está seca a esa profundidad, puede ser momento de regar, según lo que necesite tu planta."},
+ {"start": 45,  "end": 65,  "text": "Ahora revisa la maceta. ¿Tiene orificios de drenaje en la base? Esos agujeros dejan salir el agua que sobra. Si el agua se queda acumulada, las raíces pasan demasiado tiempo en tierra empapada. Y si usas plato, vacíalo después de regar."},
+ {"start": 65,  "end": 85,  "text": "La luz también puede influir. Fíjate dónde está tu planta y cuánta luz recibe durante el día. Cada especie tiene necesidades distintas: algunas toleran poca luz y otras necesitan mucha claridad. Si no sabes cuál es la tuya, busca su nombre y revisa sus cuidados."},
+ {"start": 85,  "end": 105, "text": "Si una hoja ya está muy amarilla o seca, puedes retirarla. Usa tijeras limpias y corta cerca del tallo, con cuidado. No arranques hojas sanas: la planta las necesita para seguir creciendo. Y limpia las tijeras al terminar."},
+ {"start": 105, "end": 115, "text": "En resumen: revisa la humedad de la tierra, el drenaje y la luz antes de cambiar tu rutina de cuidados."},
+ {"start": 115, "end": 120, "text": "Observa los cambios durante los próximos días y ajusta poco a poco."}
+]
