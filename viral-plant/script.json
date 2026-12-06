@@ -1,0 +1,32 @@
+[
+ {
+  "start": 0,
+  "end": 4,
+  "text": "Esta hoja se puso amarilla. ¿Culpa del riego?"
+ },
+ {
+  "start": 4,
+  "end": 12,
+  "text": "Pista uno: la tierra. Mete un dedo. Si sigue húmeda, regar otra vez no suele ser la solución."
+ },
+ {
+  "start": 12,
+  "end": 21,
+  "text": "Pista dos: la maceta. Si no tiene orificios, el agua se queda abajo y las raíces pasan más tiempo mojadas."
+ },
+ {
+  "start": 21,
+  "end": 29,
+  "text": "Pista tres: la luz. Cada planta tiene la suya. Y moverla de golpe también la estresa."
+ },
+ {
+  "start": 29,
+  "end": 37,
+  "text": "Pero ojo: una hoja amarilla puede tener varias causas. Y a veces es simplemente una hoja vieja."
+ },
+ {
+  "start": 37,
+  "end": 45,
+  "text": "Revisa, cambia una cosa a la vez, y dime en comentarios: ¿cuál era tu respuesta?"
+ }
+]
