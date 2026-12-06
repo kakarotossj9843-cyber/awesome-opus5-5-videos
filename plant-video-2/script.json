@@ -1,0 +1,37 @@
+[
+ {
+  "start": 0,
+  "end": 5,
+  "text": "Vamos a revisar esta planta antes de cambiarle el riego."
+ },
+ {
+  "start": 5,
+  "end": 25,
+  "text": "Primero, observa. Mira la planta entera: las hojas de arriba, las de abajo y la maceta. ¿Las hojas amarillas son viejas o nuevas? ¿Hay manchas o bordes secos? Todavía no asumas la causa: por ahora, solo estamos mirando."
+ },
+ {
+  "start": 25,
+  "end": 50,
+  "text": "Ahora, la tierra. Mete un dedo o un palito de madera unos centímetros. Puedes probar en dos o tres puntos de la maceta. Si sale húmedo o con tierra pegada, mejor no añadas agua de inmediato. Espera unos días y vuelve a revisar. Si sale seco y limpio, la tierra está seca a esa profundidad."
+ },
+ {
+  "start": 50,
+  "end": 75,
+  "text": "Levanta la maceta con cuidado sosteniendo la base de la planta, y mira debajo. ¿Tiene orificios de drenaje? Son importantes para que el agua que sobra pueda salir. Si en el plato quedó agua acumulada, retírala. Así las raíces no se quedan en agua. Haz esto unos minutos después de regar."
+ },
+ {
+  "start": 75,
+  "end": 95,
+  "text": "Ahora fíjate dónde está la planta. ¿Está junto a una ventana, en un rincón con poca luz, o recibe sol directo por la tarde? Observa cómo le llega la luz durante el día. Antes de moverla, consulta qué necesita tu especie: algunas prefieren luz indirecta y otras toleran más sol."
+ },
+ {
+  "start": 95,
+  "end": 110,
+  "text": "Por último, retira solo las hojas muy dañadas, con tijeras limpias. Las demás se quedan. Así queda la planta: más ordenada, y ahora toca observarla."
+ },
+ {
+  "start": 110,
+  "end": 120,
+  "text": "En resumen: observa, revisa la tierra, el drenaje y la luz. Haz un cambio a la vez y observa cómo responde."
+ }
+]
